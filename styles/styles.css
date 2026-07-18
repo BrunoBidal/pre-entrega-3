@@ -1,0 +1,137 @@
+*{
+  padding : 0; 
+  margin: 0; 
+  box-sizing: border-box;
+}
+
+@font-face {
+    font-family: 'Monument Extended';
+    src: url('../fuentes/MonumentExtended-Regular.woff2') format('woff2'),
+        url('../fuentes/MonumentExtended-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Hagrid Text Trial';
+    src: url('../fuentes/HagridTextTrial-Extrabold.woff2') format('woff2'),
+        url('../fuentes/HagridTextTrial-Extrabold.woff') format('woff');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+header{
+  display: flex;
+  background-color: #000000;  
+  text-align: center;
+  justify-content: center }
+
+  .logo
+  {display: flex;  
+  padding: 20px;
+  width: 200px;
+  height: 200px;
+  } 
+
+main { 
+  background-color: #BDA99B; 
+  padding: 20px;}
+
+.text-inicio {
+  color: #000000; 
+  padding: 20px;
+  font-size: 18px; 
+  text-align: justify; 
+  font-family: "Poppins", sans-serif;
+  font-weight: 100;
+  font-style: normal;
+} 
+
+
+h1{
+  color: #000000; 
+  padding: 20px;
+  font-family:"Monument Extended";
+  font-size: 36px; 
+  text-align: start; 
+  text-decoration: none;
+
+ 
+}
+
+footer { 
+  background-color: #878787; 
+  padding: 20px; 
+  text-align: center; 
+  color: #000000; 
+}
+
+  h2 {
+    display: flex;
+    justify-content: start ;
+    color: #000000; 
+    padding: 20px;
+    font-family:"Hagrid Text Trial";
+    font-size: 24px; 
+    text-decoration: none;
+  }
+
+  .footer-content {
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    
+  }
+  
+  footer div ul li {
+    list-style: none;
+    
+  }
+
+  .ubicacion {
+    display: flex; 
+    flex-direction: column; 
+    align-items: center; 
+  }
+
+  .redes {
+    display: flex; 
+    flex-direction: column; 
+    align-items: center; 
+    height: 400px;
+    
+  }
+
+  .turnos {
+    display: flex; 
+    flex-direction: column; 
+    align-items: center; 
+    height: 400px
+  
+  }
+
+  .button-footer{
+    display: flex; 
+    flex-direction: column;
+    justify-content: center; 
+    align-items: center; 
+    height: 400px;
+  }
+
+  .button{background-color: black;
+    color: white;
+    font-size: 20px;
+    border-radius: 12px;
+    padding: 10px 10px;
+    cursor: pointer;
+  }
+
+  .links{
+    text-decoration: none;
+    color: white;
+  }
+
+
+
